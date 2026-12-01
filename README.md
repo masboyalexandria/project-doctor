@@ -6,7 +6,7 @@
 
 ## Get it free on Agensi
 
-**→ [Mas Boy's creator profile on Agensi](https://www.agensi.io/creators/masboyalexandria)** — Project Doctor is in Agensi review right now; the direct listing link replaces this line the moment it goes live. Install it in your agent and ask "why won't this project start?" This repo contains the full free skill package — `SKILL.md`, the zero-dependency diagnostic script, and real example runs.
+**→ [Mas Boy's creator profile on Agensi](https://www.agensi.io/creators/masboyalexandria)** — Project Doctor is in Agensi review right now; the direct listing link replaces this line the moment it goes live. Install it in your agent and ask "why won't this project start?" This repo contains the full free skill package — `skills/project-doctor/SKILL.md`, the zero-dependency diagnostic script, and real example runs.
 
 ## What it checks
 
@@ -40,12 +40,12 @@ Raw evidence: [`demo-evidence/predarena/doctor.json`](demo-evidence/predarena/do
 
 ## Install
 
-**As an agent skill:** copy `SKILL.md` (and `scripts/`) into your agent's skills folder, or install Project Doctor from [Agensi](https://www.agensi.io/creators/masboyalexandria) when the listing goes live — then ask your agent why the project won't start.
+**As an agent skill:** copy `skills/project-doctor/` (SKILL.md and scripts/) into your agent's skills folder, or install Project Doctor from [Agensi](https://www.agensi.io/creators/masboyalexandria) when the listing goes live — then ask your agent why the project won't start.
 
 **Standalone:** requires Node.js 22 or newer. Zero dependencies, no network.
 
 ```sh
-node scripts/doctor.mjs <project-dir> [--out <dir>]
+node skills/project-doctor/scripts/doctor.mjs <project-dir> [--out <dir>]
 ```
 
 Exit code 1 when blockers exist (so it can gate CI or a setup script), 0 otherwise. With `--out` it also writes `doctor.json` for machine consumption.

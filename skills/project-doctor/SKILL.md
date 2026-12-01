@@ -1,6 +1,7 @@
 ---
 name: project-doctor
 description: Diagnose why a project will not start — runtime versions, missing dependencies, .env gaps, port conflicts, stale build artifacts — with the exact fix command for every blocker. Deterministic checks, secret values never printed.
+license: MIT
 ---
 
 # Project Doctor — Why Won't It Start?
