@@ -1,0 +1,38 @@
+{
+  "tool": "project-doctor",
+  "version": "1.0.0",
+  "root": "/home/hatch/workspace/agensi-token-radar/token-launch-radar/scripts",
+  "projectTypes": [
+    "node"
+  ],
+  "verdict": "DEGRADED",
+  "counts": {
+    "blocker": 0,
+    "warn": 1,
+    "pass": 2,
+    "info": 0
+  },
+  "findings": [
+    {
+      "severity": "pass",
+      "check": "node-version",
+      "title": "Node v24.22.1 satisfies engines \">=22.18\"",
+      "detail": "",
+      "fix": null
+    },
+    {
+      "severity": "warn",
+      "check": "lockfile",
+      "title": "No lockfile",
+      "detail": "No package-lock.json, pnpm-lock.yaml, yarn.lock or bun.lockb — installs are not reproducible.",
+      "fix": "npm install   # creates package-lock.json"
+    },
+    {
+      "severity": "pass",
+      "check": "build-artifacts",
+      "title": "Build output present (out)",
+      "detail": "",
+      "fix": null
+    }
+  ]
+}

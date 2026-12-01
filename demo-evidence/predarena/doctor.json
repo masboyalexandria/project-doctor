@@ -1,0 +1,59 @@
+{
+  "tool": "project-doctor",
+  "version": "1.0.0",
+  "root": "/home/hatch/workspace/solana-perps/app",
+  "projectTypes": [
+    "node"
+  ],
+  "verdict": "BLOCKED",
+  "counts": {
+    "blocker": 1,
+    "warn": 0,
+    "pass": 4,
+    "info": 1
+  },
+  "findings": [
+    {
+      "severity": "info",
+      "check": "node-version",
+      "title": "No engines.node declared",
+      "detail": "Running Node v24.22.1; package.json does not pin a Node range, so version drift will not be caught early.",
+      "fix": null
+    },
+    {
+      "severity": "pass",
+      "check": "lockfile",
+      "title": "Lockfile present (pnpm-lock.yaml)",
+      "detail": "",
+      "fix": null
+    },
+    {
+      "severity": "pass",
+      "check": "dependencies",
+      "title": "All 16 declared dependencies installed",
+      "detail": "",
+      "fix": null
+    },
+    {
+      "severity": "pass",
+      "check": "build-artifacts",
+      "title": "Build output present (.next)",
+      "detail": "",
+      "fix": null
+    },
+    {
+      "severity": "blocker",
+      "check": "env",
+      "title": ".env missing (.env.example exists)",
+      "detail": "The project ships .env.example with 2 variables but there is no .env. Most won't-start crashes trace to this.",
+      "fix": "cp .env.example .env   # then fill in real values"
+    },
+    {
+      "severity": "pass",
+      "check": "git",
+      "title": "Working tree clean",
+      "detail": "",
+      "fix": null
+    }
+  ]
+}
