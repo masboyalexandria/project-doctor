@@ -6,7 +6,7 @@
 
 ## Get it free on Agensi
 
-**→ [Mas Boy's creator profile on Agensi](https://www.agensi.io/r/MASBOY?to=/creators/masboyalexandria)** — Project Doctor is in Agensi review right now; the direct listing link replaces this line the moment it goes live. Install it in your agent and ask "why won't this project start?" This repo contains the full free skill package — `skills/project-doctor/SKILL.md`, the zero-dependency diagnostic script, and real example runs.
+**→ [Project Doctor on Agensi (free)](https://www.agensi.io/r/MASBOY?to=/skills/project-doctor-why-wont-your-app-start)** — install it in your agent and ask "why won't this project start?" This repo contains the full free skill package — `skills/project-doctor/SKILL.md`, the zero-dependency diagnostic script, and real example runs.
 
 Links to Agensi on this page are affiliate links — if you join through them, I earn a commission on purchases for 6 months at no extra cost to you.
 
@@ -43,7 +43,7 @@ Raw evidence: [`demo-evidence/predarena/doctor.json`](demo-evidence/predarena/do
 
 ## Install
 
-**As an agent skill:** copy `skills/project-doctor/` (SKILL.md and scripts/) into your agent's skills folder, or install Project Doctor from [Agensi](https://www.agensi.io/r/MASBOY?to=/creators/masboyalexandria) when the listing goes live — then ask your agent why the project won't start.
+**As an agent skill:** copy `skills/project-doctor/` (SKILL.md and scripts/) into your agent's skills folder, or install Project Doctor from [Agensi](https://www.agensi.io/r/MASBOY?to=/skills/project-doctor-why-wont-your-app-start) — then ask your agent why the project won't start.
 
 **Standalone:** requires Node.js 22 or newer. Zero dependencies, no network.
 
@@ -62,7 +62,7 @@ Exit code 1 when blockers exist (so it can gate CI or a setup script), 0 otherwi
 
 ## Pair it with
 
-Project Doctor gets your app running; [Review Lite](https://github.com/masboyalexandria/review-lite) (free) checks the code that runs — secrets, silent catches, oversized files — in 60 seconds, and Code Review Pro gives the full severity-ranked review before you merge. Start with the doctor, ship with the review. All of Mas Boy's skills: [agent-skills-by-masboy](https://github.com/masboyalexandria/agent-skills-by-masboy) · [Agensi creator profile](https://www.agensi.io/r/MASBOY?to=/creators/masboyalexandria).
+Project Doctor gets your app running; [Code Review Lite](https://www.agensi.io/r/MASBOY?to=/skills/code-review-lite-catch-secrets-before-you-commit) (free) checks the code that runs — secrets, silent catches, oversized files — in 60 seconds, and [Code Review Pro](https://www.agensi.io/r/MASBOY?to=/skills/code-review-pro-blockers-risks-and-nits-line-by-line) gives the full severity-ranked review before you merge. Start with the doctor, ship with the review. All of Mas Boy's skills: [agent-skills-by-masboy](https://github.com/masboyalexandria/agent-skills-by-masboy) · [Agensi creator profile](https://www.agensi.io/r/MASBOY?to=/creators/masboyalexandria).
 
 ## License
 
